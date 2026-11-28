@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "331645631899",
+    "project_id": "mynotes-shema-01",
+    "storage_bucket": "mynotes-shema-01.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:331645631899:android:e31800cb328a028745753e",
+        "android_client_info": {
+          "package_name": "com.example.mynotes"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAYBNlmsZUjnLu3Kf1lixwbGR6h3DZBJr4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:331645631899:android:01e2d8f89af49df745753e",
+        "android_client_info": {
+          "package_name": "com.shema.mynotes"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAYBNlmsZUjnLu3Kf1lixwbGR6h3DZBJr4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
